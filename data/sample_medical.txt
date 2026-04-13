@@ -1,0 +1,104 @@
+Acute Myocardial Infarction Treatment Protocol
+
+Patient Care Guidelines for Heart Attack Management
+
+Medical Terminology:
+- Myocardial Infarction (MI): Commonly known as heart attack
+- Acute Coronary Syndrome (ACS): Umbrella term for heart-related emergencies
+- Percutaneous Coronary Intervention (PCI): Minimally invasive procedure, also called angioplasty
+- Electrocardiogram (ECG): Heart rhythm monitoring test
+- Troponin: Cardiac biomarker indicating heart muscle damage
+
+Clinical Presentation:
+Patients presenting with acute myocardial infarction typically experience:
+- Severe chest pain or pressure
+- Shortness of breath
+- Nausea and vomiting
+- Diaphoresis (excessive sweating)
+- Radiation of pain to left arm, jaw, or back
+
+Immediate Assessment Protocol:
+Upon patient arrival, the medical team must complete the following within 10 minutes:
+1. 12-lead ECG to identify ST-elevation or depression
+2. Vital signs monitoring including blood pressure and oxygen saturation
+3. Brief history and physical examination
+4. Intravenous access establishment
+
+Diagnostic Testing:
+Laboratory tests required for MI diagnosis:
+- Cardiac biomarkers (Troponin I or Troponin T)
+- Complete blood count (CBC)
+- Comprehensive metabolic panel
+- Lipid profile
+- PT/PTT for coagulation studies
+
+Treatment Approach:
+The primary goal is rapid reperfusion therapy to restore blood flow to the affected coronary artery.
+
+Primary PCI (Preferred Method):
+- Door-to-balloon time target: less than 90 minutes
+- Performed in cardiac catheterization laboratory
+- Involves balloon angioplasty and stent placement
+- Requires experienced interventional cardiologist
+
+Thrombolytic Therapy (Alternative):
+- Used when PCI is not available within 120 minutes
+- Contraindications include recent surgery, active bleeding, or stroke history
+- Door-to-needle time target: less than 30 minutes
+
+Medication Regimen:
+Standard acute MI medications include:
+1. Aspirin 325mg loading dose (chewed for rapid absorption)
+2. Clopidogrel 600mg loading dose (P2Y12 inhibitor)
+3. Atorvastatin 80mg daily (high-intensity statin)
+4. Metoprolol 25mg twice daily (beta-blocker)
+5. Lisinopril 5mg daily (ACE inhibitor)
+
+Contraindications and Precautions:
+Patients with the following conditions require modified treatment:
+- Active bleeding disorders
+- Recent major surgery (within 2 weeks)
+- Known allergies to antiplatelet medications
+- Severe kidney disease (creatinine >2.5 mg/dL)
+- History of intracranial hemorrhage
+
+Post-Procedure Care:
+Following successful reperfusion therapy:
+- Continuous cardiac monitoring for 24-48 hours
+- Serial ECGs and cardiac biomarkers
+- Echocardiogram to assess left ventricular function
+- Patient education regarding lifestyle modifications
+
+Cardiac Rehabilitation:
+All post-MI patients should be enrolled in cardiac rehabilitation program including:
+- Supervised exercise training
+- Nutritional counseling
+- Smoking cessation support
+- Medication adherence education
+- Psychological support
+
+Follow-up Care:
+Scheduled appointments with:
+- Cardiologist within 1-2 weeks
+- Primary care physician within 1 week
+- Cardiac rehabilitation team within 2-4 weeks
+
+Long-term Management:
+Chronic medications for secondary prevention:
+- Dual antiplatelet therapy for 12 months minimum
+- High-intensity statin therapy indefinitely
+- Beta-blocker therapy (unless contraindicated)
+- ACE inhibitor or ARB therapy
+
+Prognosis:
+With prompt recognition and appropriate treatment, survival rates for acute myocardial infarction have improved significantly. Early intervention within the first few hours is crucial for optimal outcomes and preservation of cardiac function.
+
+Quality Metrics:
+Hospitals track key performance indicators:
+- Door-to-balloon time for primary PCI
+- Door-to-needle time for thrombolytic therapy
+- Appropriate medication prescribing at discharge
+- Patient satisfaction scores
+- 30-day readmission rates
+
+This protocol ensures standardized, evidence-based care for all patients presenting with acute myocardial infarction, maximizing the likelihood of positive outcomes while minimizing complications.
